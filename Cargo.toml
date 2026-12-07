@@ -1,0 +1,20 @@
+[package]
+name = "v1-shell-paper-generator"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Render a Final Identity Plan v1 certificate to an A4 PNG"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+datamatrix = "0.3"
+fontdue = "0.9"
+image = { version = "0.25", default-features = false, features = ["png"] }
+resvg = { version = "0.50", default-features = false }
+sha2 = "0.10"
+sha3 = "0.10"
+blake2 = "0.10"
+skein = "0.2"
+include_dir = "0.7"
+crc32fast = "1"

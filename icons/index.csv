@@ -1,0 +1,257 @@
+byte,file,material,icon,status
+0,byte_0.svg,fingerprint,Fingerprint,exact
+1,byte_1.svg,casino,Dice,exact
+2,byte_2.svg,bolt,Lightning,exact
+3,byte_3.svg,album,Disc,exact
+4,byte_4.svg,attach_file,Paperclip,exact
+5,byte_5.svg,hexagon,Hexagon,exact
+6,byte_6.svg,icecream,Ice cream,exact
+7,byte_7.svg,square,Square,exact
+8,byte_8.svg,thermostat,Thermometer,exact
+9,byte_9.svg,extension,Puzzle,exact
+10,byte_10.svg,hourglass_empty,Hourglass,exact
+11,byte_11.svg,battery_full,Battery,exact
+12,byte_12.svg,volcano,Volcano,exact
+13,byte_13.svg,keyboard,Keyboard,exact
+14,byte_14.svg,change_history,Triangle,exact
+15,byte_15.svg,stairs,Stairs,exact
+16,byte_16.svg,water_drop,Droplet,exact
+17,byte_17.svg,grass,Seedling,close
+18,byte_18.svg,local_shipping,Truck,exact
+19,byte_19.svg,tornado,Tornado,exact
+20,byte_20.svg,weekend,Sofa,exact
+21,byte_21.svg,format_paint,Paint roller,exact
+22,byte_22.svg,stadium,Podium,close
+23,byte_23.svg,shield,Shield,exact
+24,byte_24.svg,push_pin,Pin,exact
+25,byte_25.svg,refresh,Refresh,exact
+26,byte_26.svg,thumb_up,Check,close
+27,byte_27.svg,pentagon,Pentagon,exact
+28,byte_28.svg,bluetooth,Bluetooth,exact
+29,byte_29.svg,circle,Circle,exact
+30,byte_30.svg,architecture,Compass tool,exact
+31,byte_31.svg,computer,Monitor,exact
+32,byte_32.svg,person,User,exact
+33,byte_33.svg,emoji_events,Trophy,exact
+34,byte_34.svg,motorcycle,Motorcycle,exact
+35,byte_35.svg,signpost,Signpost,exact
+36,byte_36.svg,king_bed,Bed,exact
+37,byte_37.svg,liquor,Bottle,exact
+38,byte_38.svg,cloud,Cloud,exact
+39,byte_39.svg,fence,Traffic cone,substitute
+40,byte_40.svg,email,Mail,exact
+41,byte_41.svg,cast,Screen mirror,exact
+42,byte_42.svg,favorite,Heart,exact
+43,byte_43.svg,brush,Brush,exact
+44,byte_44.svg,tag,Tag,exact
+45,byte_45.svg,colorize,Pipette,exact
+46,byte_46.svg,soap,Toilet,substitute
+47,byte_47.svg,outdoor_grill,Frying pan,close
+48,byte_48.svg,nightlight,Moon,exact
+49,byte_49.svg,toys,Balloon,close
+50,byte_50.svg,factory,Factory,exact
+51,byte_51.svg,key,Key,exact
+52,byte_52.svg,edit,Pencil,exact
+53,byte_53.svg,phone,Phone,exact
+54,byte_54.svg,precision_manufacturing,Drill,close
+55,byte_55.svg,lightbulb,Ceiling light,close
+56,byte_56.svg,route,Route,exact
+57,byte_57.svg,accessibility,Accessible person,exact
+58,byte_58.svg,fitness_center,Dumbbell,exact
+59,byte_59.svg,mosque,Office,substitute
+60,byte_60.svg,bento,Container,close
+61,byte_61.svg,sim_card,SIM card,exact
+62,byte_62.svg,wallet,Wallet,exact
+63,byte_63.svg,wind_power,Wind turbine,exact
+64,byte_64.svg,restaurant,Fork knife,exact
+65,byte_65.svg,festival,Tent,exact
+66,byte_66.svg,bakery_dining,Croissant,exact
+67,byte_67.svg,ice_skating,Ice skate,exact
+68,byte_68.svg,voicemail,Voicemail,exact
+69,byte_69.svg,location_city,Building,exact
+70,byte_70.svg,radar,Waveform,close
+71,byte_71.svg,temple_buddhist,Bank,close
+72,byte_72.svg,speaker,Volume,exact
+73,byte_73.svg,sports_golf,Golf,exact
+74,byte_74.svg,fire_extinguisher,Safety goggles,substitute
+75,byte_75.svg,wine_bar,Wine,exact
+76,byte_76.svg,phishing,Fishing,exact
+77,byte_77.svg,agriculture,Tractor,exact
+78,byte_78.svg,straighten,Ruler,exact
+79,byte_79.svg,medication,Medicine add,close
+80,byte_80.svg,emoji_nature,Tulip,close
+81,byte_81.svg,apartment,Apartment,exact
+82,byte_82.svg,menu,More horizontal,close
+83,byte_83.svg,qr_code,Qr code,exact
+84,byte_84.svg,wb_sunny,Sun,exact
+85,byte_85.svg,markunread_mailbox,Inbox,close
+86,byte_86.svg,stroller,Walking,substitute
+87,byte_87.svg,flag,Flag,exact
+88,byte_88.svg,savings,Piggy bank,exact
+89,byte_89.svg,sports_tennis,Tennis,exact
+90,byte_90.svg,bathtub,Bathtub,exact
+91,byte_91.svg,vaccines,Syringe,exact
+92,byte_92.svg,cookie,Cookie,exact
+93,byte_93.svg,directions_bike,Bicycle,exact
+94,byte_94.svg,egg,Egg,exact
+95,byte_95.svg,sports_hockey,Whistle,close
+96,byte_96.svg,propane_tank,Cylinder,close
+97,byte_97.svg,monitor_heart,Activity,close
+98,byte_98.svg,apple,Apple,exact
+99,byte_99.svg,content_cut,Scissors,exact
+100,byte_100.svg,room_service,Teapot,close
+101,byte_101.svg,forklift,Forklift,exact
+102,byte_102.svg,shopping_cart,Cart,exact
+103,byte_103.svg,ramen_dining,Bowl,exact
+104,byte_104.svg,gavel,Hammer,close
+105,byte_105.svg,flight,Plane,exact
+106,byte_106.svg,umbrella,Umbrella,exact
+107,byte_107.svg,theater_comedy,Party hat,close
+108,byte_108.svg,wifi,Wifi,exact
+109,byte_109.svg,solar_power,Solar panel,exact
+110,byte_110.svg,conveyor_belt,Anvil,substitute
+111,byte_111.svg,rocket,Rocket,exact
+112,byte_112.svg,satellite_alt,Satellite,exact
+113,byte_113.svg,eco,Leaf,exact
+114,byte_114.svg,warning,Warning,exact
+115,byte_115.svg,local_pizza,Pizza,exact
+116,byte_116.svg,landscape,Forest,close
+117,byte_117.svg,toggle_on,Toggle left,exact
+118,byte_118.svg,smartphone,Mobile phone,exact
+119,byte_119.svg,videocam,Video,exact
+120,byte_120.svg,kitchen,Refrigerator,close
+121,byte_121.svg,chat,Message,exact
+122,byte_122.svg,light,Lamp,close
+123,byte_123.svg,credit_card,Credit card,exact
+124,byte_124.svg,cell_tower,Network,close
+125,byte_125.svg,view_in_ar,Cube,exact
+126,byte_126.svg,military_tech,Medal,exact
+127,byte_127.svg,headphones,Headphones,exact
+128,byte_128.svg,shower,Shower,exact
+129,byte_129.svg,diamond,Diamond,exact
+130,byte_130.svg,biotech,Microscope lab,exact
+131,byte_131.svg,power,Power,exact
+132,byte_132.svg,cake,Cake,exact
+133,byte_133.svg,pie_chart,Chart pie,exact
+134,byte_134.svg,science,Flask,exact
+135,byte_135.svg,outlet,Plug,exact
+136,byte_136.svg,hardware,Toolbox,close
+137,byte_137.svg,bookmark,Bookmark,exact
+138,byte_138.svg,sports_esports,Gamepad,exact
+139,byte_139.svg,local_drink,Glass,exact
+140,byte_140.svg,smart_toy,Robot,exact
+141,byte_141.svg,hive,Bee,close
+142,byte_142.svg,blender,Cooking pot,close
+143,byte_143.svg,back_hand,Cursor,substitute
+144,byte_144.svg,local_mall,Bag,exact
+145,byte_145.svg,link,Link,exact
+146,byte_146.svg,confirmation_number,Ticket event,exact
+147,byte_147.svg,flashlight_on,Sunrise,close
+148,byte_148.svg,usb,Usb,exact
+149,byte_149.svg,castle,Bridge,substitute
+150,byte_150.svg,cruelty_free,Rabbit,exact
+151,byte_151.svg,warehouse,Warehouse,exact
+152,byte_152.svg,watch,Stopwatch,close
+153,byte_153.svg,search,Search,exact
+154,byte_154.svg,celebration,Confetti,exact
+155,byte_155.svg,face,User circle,close
+156,byte_156.svg,build,Wrench,exact
+157,byte_157.svg,cyclone,Hurricane,exact
+158,byte_158.svg,handshake,User check,substitute
+159,byte_159.svg,menu_book,Book,exact
+160,byte_160.svg,cable,USB-C,close
+161,byte_161.svg,elevator,Elevator,exact
+162,byte_162.svg,park,Tree,exact
+163,byte_163.svg,explore,Compass,exact
+164,byte_164.svg,piano,Cassette,close
+165,byte_165.svg,calculate,Abacus,close
+166,byte_166.svg,toll,Coins,exact
+167,byte_167.svg,door_front_door,Door lock,close
+168,byte_168.svg,waves,Ocean,close
+169,byte_169.svg,attach_money,Currency dollar,exact
+170,byte_170.svg,table_restaurant,Table,exact
+171,byte_171.svg,notifications,Bell,exact
+172,byte_172.svg,window,Window,exact
+173,byte_173.svg,mouse,Mouse,exact
+174,byte_174.svg,sports_motorsports,Helmet,exact
+175,byte_175.svg,star,Star,exact
+176,byte_176.svg,groups,Users,exact
+177,byte_177.svg,coffee_maker,Mug,close
+178,byte_178.svg,fastfood,Burger,exact
+179,byte_179.svg,engineering,Gauge,substitute
+180,byte_180.svg,earbuds,Podcast,close
+181,byte_181.svg,directions_boat,Boat,exact
+182,byte_182.svg,local_florist,Flower,exact
+183,byte_183.svg,map,Map,exact
+184,byte_184.svg,tune,Sliders vertical,exact
+185,byte_185.svg,school,School,exact
+186,byte_186.svg,directions_bus,Bus,exact
+187,byte_187.svg,masks,Theater masks,exact
+188,byte_188.svg,healing,Bandage,exact
+189,byte_189.svg,local_bar,Beer,close
+190,byte_190.svg,campaign,Megaphone,exact
+191,byte_191.svg,hearing,Hearing aid,exact
+192,byte_192.svg,sailing,Sailboat,exact
+193,byte_193.svg,palette,Palette,exact
+194,byte_194.svg,fireplace,Campfire,close
+195,byte_195.svg,directions_car,Car,exact
+196,byte_196.svg,mic,Microphone,exact
+197,byte_197.svg,checkroom,Archive box,substitute
+198,byte_198.svg,balance,Balance scale,exact
+199,byte_199.svg,pool,Swimming,exact
+200,byte_200.svg,history_edu,Diploma,exact
+201,byte_201.svg,router,Router,exact
+202,byte_202.svg,visibility,Eye,exact
+203,byte_203.svg,church,Medical cross,close
+204,byte_204.svg,store,Store,exact
+205,byte_205.svg,traffic,Traffic light,exact
+206,byte_206.svg,local_gas_station,Fuel,exact
+207,byte_207.svg,newspaper,Notebook,substitute
+208,byte_208.svg,smoking_rooms,Fog,substitute
+209,byte_209.svg,print,Printer,exact
+210,byte_210.svg,settings,Settings,exact
+211,byte_211.svg,mood,Smile,exact
+212,byte_212.svg,kebab_dining,Hotdog,close
+213,byte_213.svg,movie,Film,exact
+214,byte_214.svg,audiotrack,Music,exact
+215,byte_215.svg,recycling,Recycle,exact
+216,byte_216.svg,alarm,Alarm,exact
+217,byte_217.svg,photo_camera,Camera,exact
+218,byte_218.svg,train,Train,exact
+219,byte_219.svg,work,Briefcase,exact
+220,byte_220.svg,place,Map pin,exact
+221,byte_221.svg,radio,Radio,exact
+222,byte_222.svg,lock,Lock,exact
+223,byte_223.svg,iron,Radiator,substitute
+224,byte_224.svg,bug_report,Beetle,close
+225,byte_225.svg,cottage,Eco house,close
+226,byte_226.svg,local_cafe,Coffee,exact
+227,byte_227.svg,delete,Trash,exact
+228,byte_228.svg,shopping_basket,Basket,exact
+229,byte_229.svg,local_laundry_service,Washing machine,exact
+230,byte_230.svg,home,Home,exact
+231,byte_231.svg,shelves,Books,close
+232,byte_232.svg,coronavirus,Ladybug,substitute
+233,byte_233.svg,badge,Contact card,exact
+234,byte_234.svg,oil_barrel,Rain barrel,close
+235,byte_235.svg,sports_soccer,Volleyball,close
+236,byte_236.svg,houseboat,Ship,close
+237,byte_237.svg,sports_football,Football,exact
+238,byte_238.svg,ac_unit,Snowflake,exact
+239,byte_239.svg,local_taxi,Taxi,exact
+240,byte_240.svg,museum,Library,close
+241,byte_241.svg,theaters,Clapperboard,close
+242,byte_242.svg,layers,Layers,exact
+243,byte_243.svg,redeem,Gift,exact
+244,byte_244.svg,chair,Wheelchair access,substitute
+245,byte_245.svg,inventory_2,Package,exact
+246,byte_246.svg,hub,Server,close
+247,byte_247.svg,pets,Paw,exact
+248,byte_248.svg,receipt,Receipt,exact
+249,byte_249.svg,memory,Cpu,exact
+250,byte_250.svg,calendar_today,Calendar,exact
+251,byte_251.svg,psychology,Atom,substitute
+252,byte_252.svg,luggage,Suitcase,exact
+253,byte_253.svg,public,Globe,exact
+254,byte_254.svg,microwave,Air conditioner,substitute
+255,byte_255.svg,backpack,Backpack,exact
