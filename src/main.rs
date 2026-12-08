@@ -1,19 +1,7 @@
-mod cert;
-mod font;
-mod icons;
-mod render;
-mod shell;
-
 use anyhow::{Context, Result};
-use clap::{Parser, ValueEnum};
+use clap::Parser;
 use std::path::PathBuf;
-
-#[derive(Clone, Copy, Debug, ValueEnum)]
-pub enum Lang {
-    Mixed,
-    En,
-    Zh,
-}
+use v1_shell_paper_generator::{render_png, Lang};
 
 #[derive(Parser, Debug)]
 #[command(name = "v1-shell-paper-generator")]
@@ -34,10 +22,8 @@ fn main() -> Result<()> {
     let cli = Cli::parse();
     let raw = std::fs::read(&cli.certificate)
         .with_context(|| format!("read {}", cli.certificate.display()))?;
-    let cert = cert::Certificate::parse(&raw)?;
-    let page = render::render(&cert, cli.lang)?;
-    let gray = image::DynamicImage::ImageRgba8(page).to_luma8();
-    gray.save(&cli.output)
+    let png = render_png(&raw, cli.lang)?;
+    std::fs::write(&cli.output, png)
         .with_context(|| format!("write {}", cli.output.display()))?;
     Ok(())
 }

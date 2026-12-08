@@ -5,6 +5,14 @@ edition = "2021"
 license = "Apache-2.0"
 description = "Render a Final Identity Plan v1 certificate to an A4 PNG"
 
+[lib]
+name = "v1_shell_paper_generator"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "v1-shell-paper-generator"
+path = "src/main.rs"
+
 [dependencies]
 anyhow = "1"
 clap = { version = "4", features = ["derive"] }

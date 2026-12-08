@@ -12,3 +12,5 @@ Bundled third-party assets:
   Bitstream Vera / DejaVu license
 - H icon assets
   CC0 1.0
+  Consumed from the v1-shell-icons-spec submodule (spec/icons-spec);
+  not copied into this repository.

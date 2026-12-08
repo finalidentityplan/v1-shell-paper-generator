@@ -2,7 +2,7 @@ use anyhow::{Context, Result};
 use image::{Rgba, RgbaImage};
 use include_dir::{include_dir, Dir};
 
-static ICON_DIR: Dir<'_> = include_dir!("$CARGO_MANIFEST_DIR/icons");
+static ICON_DIR: Dir<'_> = include_dir!("$CARGO_MANIFEST_DIR/spec/icons-spec/icons");
 
 pub struct IconStore {
     cache: Vec<Option<RgbaImage>>,

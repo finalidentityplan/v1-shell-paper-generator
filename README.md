@@ -32,9 +32,25 @@ Fonts: Noto Sans CJK SC Regular/Bold for text, SIL OFL 1.1; DejaVu Sans
 Mono for Base32, Bitstream Vera license. All fonts are bundled unmodified
 with their license texts and notices.
 
+## Cross-repository references
+
+The H icon assets are **not copied** into this repository. They are consumed
+directly from `v1-shell-icons-spec`, pinned as a git submodule:
+
+```text
+spec/icons-spec  ->  https://github.com/finalidentityplan/v1-shell-icons-spec
+```
+
+The recorded submodule commit selects the exact icon set the build uses, so
+the assets cannot drift from the specification.
+
 ## Build and run
 
 ```bash
+git clone --recursive https://github.com/finalidentityplan/v1-shell-paper-generator
+# existing clone:
+git submodule update --init
+
 cargo test
 cargo build --release
 ./target/release/v1-shell-paper-generator --lang mixed cert.bin letter.png
@@ -45,6 +61,30 @@ cargo build --release
 The embedded font is Noto Sans CJK SC Regular, SIL OFL 1.1. See
 [`fonts/FONT-NOTICE.md`](fonts/FONT-NOTICE.md) and
 [`fonts/OFL.txt`](fonts/OFL.txt).
+
+### WebAssembly
+
+The same code compiles for `wasm32-unknown-unknown`, with no wasm-bindgen:
+
+```bash
+rustup target add wasm32-unknown-unknown
+cargo build --release --target wasm32-unknown-unknown --lib
+```
+
+The module exports a small C ABI ([`src/wasm.rs`](src/wasm.rs)):
+
+| export | signature |
+|---|---|
+| `fip1_paper_alloc` | `(len: usize) -> *mut u8` |
+| `fip1_paper_render` | `(cert: *const u8, len: usize, lang: u32, out_len: *mut usize) -> *mut u8` |
+| `fip1_paper_free` | `(ptr: *mut u8, len: usize)` |
+
+`lang` is `0` = mixed, `1` = en, `2` = zh. `fip1_paper_render` returns a PNG
+buffer and writes its length to `out_len`, or returns null on error. Every
+buffer is released with `fip1_paper_free`.
+
+The wasm module embeds the same fonts and is therefore large (~34 MB);
+subsetting the fonts is required before shipping it to a browser.
 
 ## Scope
 

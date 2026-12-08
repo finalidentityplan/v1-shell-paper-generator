@@ -1,0 +1,3 @@
+[submodule "spec/icons-spec"]
+	path = spec/icons-spec
+	url = https://github.com/finalidentityplan/v1-shell-icons-spec.git
